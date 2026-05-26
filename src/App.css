@@ -409,6 +409,7 @@
   font-size: 0.86rem;
   color: var(--muted);
   font-weight: 700;
+  padding-right: 4px;
 }
 
 .hero-device-panel {
